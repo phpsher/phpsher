@@ -51,4 +51,4 @@ Backend developer from the GitHub ecosystem, focused on PHP applications, APIs a
 
 ## Connect
 
-- GitHub: [@phpsher](https://github.com/phpsher)
+- Telegram: [@phpsher](https://t.me/phpsher)
